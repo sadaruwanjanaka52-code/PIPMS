@@ -1,0 +1,6 @@
+{
+  "name": "Political Intelligence Profile Management System",
+  "description": "Enterprise intelligence knowledge management platform for Political Desk with bilingual support (English & Sinhala), legal records, network visualization, document management, and role-based security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_API"]
+}
